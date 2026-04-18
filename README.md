@@ -190,6 +190,18 @@ El sistema solo utiliza documentación verificada:
 
 ---
 
+## 🧪 Ejemplos reales
+
+Proyectos generados con Astro Learning Engine usando modo BUILD:
+
+| Proyecto | Descripción | Snapshots usados |
+|----------|-------------|-----------------|
+| [cv-ficticio-astro](https://github.com/xavimape/cv-ficticio-astro) | CV web ficticio con 3 páginas, layout compartido y estilos propios | `routing-basic` |
+
+> ¿Generaste algo con este sistema? Abrí un PR y agregá tu proyecto a la tabla.
+
+---
+
 ## 🤝 Contribuir
 
 Las contribuciones son bienvenidas. Si desarrollaste snapshots útiles o mejoras al prompt master, abrí un Pull Request.
@@ -204,12 +216,16 @@ Las contribuciones son bienvenidas. Si desarrollaste snapshots útiles o mejoras
 
 ## 📄 Licencia
 
-Distribuido bajo licencia MIT. Ver [`LICENSE`](LICENSE) para más información.
+Copyright © 2026 [xavimape](https://github.com/xavimape). Todos los derechos reservados sobre el diseño del sistema, la arquitectura de prompts y el formato ASTRO_SNAPSHOT.
+
+Distribuido bajo licencia **MIT** — podés usar, copiar, modificar y distribuir este proyecto libremente, siempre que se mantenga el aviso de copyright original. Ver [`LICENSE`](LICENSE) para el texto completo.
+
+> **Nota sobre los proyectos generados:** El código producido por el modo BUILD pertenece a quien lo genera. Astro Learning Engine es el sistema; tu proyecto es tuyo.
 
 ---
 
 <div align="center">
 
-Hecho por **[xavimape](https://github.com/xavimape)** · Powered by Astro + Claude AI
+Copyright © 2026 **[xavimape](https://github.com/xavimape)** · Powered by [Astro](https://astro.build) + [Claude AI](https://claude.ai)
 
 </div>

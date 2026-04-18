@@ -1,0 +1,10 @@
+[ASTRO_SNAPSHOT]
+id:
+concepto:
+explicación:
+patrón:
+snippet:
+uso_directo:
+dependencias:
+tags:
+[/ASTRO_SNAPSHOT]

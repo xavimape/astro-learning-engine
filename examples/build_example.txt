@@ -1,0 +1,12 @@
+modo build
+usar snapshots: routing-basic
+crear: blog simple
+
+Salida esperada:
+src/
+  pages/
+    index.astro
+
+npm init -y
+npm install astro
+npm run dev
